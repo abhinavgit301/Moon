@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Moon Orbit Animation</title>
+  <style>
+    body{background: url(starnight.jpg);}
+    .container{
+        height:200px;
+        width:200px;
+        border-radius: 50%;
+        background: url(sun-blasts-a-m66-flare.jpg);
+        box-shadow: 5px 5px 100px 25px rgb(245, 87, 2);
+        margin:auto;
+        position:relative;
+        top:300px;
+    }
+    .orbit{
+        height: 400px;
+        width: 500px;
+        border-radius: 100%;
+        margin: auto;
+        position: relative;
+        animation-name: moon;
+        animation-duration: 14s;
+        animation-iteration-count: infinite;
+        animation-timing-function: linear;
+    }
+    .moon{
+        height:50px;
+        width:50px;
+        background-color: white;
+        box-shadow: 2px 2px 40px 10px white;
+        border-radius: 100%;
+        filter: brightness(100%);
+        
+    }
+     
+    @keyframes moon{
+        0%{
+            transform: rotate(0deg);
+        }
+        100%{
+            transform: rotate(360deg);
+        }
+    }
+
+   
+
+  </style>
+</head>
+<body>
+<div class="container"></div>
+<div class="orbit">
+<div class="moon"></div>
+<div>
+</body>
+</html>
